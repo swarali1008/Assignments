@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Sunbeam Infotech</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="brand" href="index.html">
+        <div class="logo">S</div>
+        <div>
+            <h1>Sunbeam Infotech</h1>
+            <p>Empowering Careers Through Technology</p>
+        </div>
+    </a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="auth-wrap">
+    <form class="form-card auth-card" id="registerForm" data-message="Registration form submitted in this demo. Connect a backend to create accounts.">
+
+        <h2 style="text-align:center;color:#263A32;margin-bottom:5px">Create Account</h2>
+        <p class="subtitle">Register to get started</p>
+
+        <label for="regName">Full Name</label>
+        <input id="regName" type="text" placeholder="Enter your name" required>
+
+        <label for="regEmail">Email Address</label>
+        <input id="regEmail" type="email" placeholder="Enter your email" required>
+
+        <label for="regPhone">Phone Number</label>
+        <input id="regPhone" type="tel" pattern="[0-9]{10}" title="Enter a 10-digit phone number" placeholder="Enter your 10-digit phone number" required>
+
+        <label for="regPassword">Password</label>
+        <input id="regPassword" type="password" minlength="6" placeholder="Create a password" required>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input id="confirmPassword" type="password" minlength="6" placeholder="Confirm your password" required>
+
+        <button type="submit">Register</button>
+
+        <p class="form-note">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </form>
+</main>
+
+<footer>
+    <h3>Sunbeam Infotech</h3>
+    <p>Address: Pune, Maharashtra, India</p>
+    <p>Email: info@sunbeaminfo.in | Phone: +91 20 2440 3095</p>
+
+    <p class="copyright">&copy; 2026 Sunbeam Infotech. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
